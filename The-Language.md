@@ -34,4 +34,4 @@ There are 6 pre-initialised variables that are used to hold data for the command
 | `g` | `char` | Char value of the first argument's first character | `' '` |
 | `G` | `char` Array | Char Array of the first argument | `null` |
 | `s` | `String` | String value of the first argument | `""` |
-| `S` | `String` | String value of the the arguments put together | `" "` |
+| `S` | `String` | String value of the the arguments put together by a space `" "` | `" "` |
