@@ -18,6 +18,7 @@ Note: the `[Pp]` followed by a `|` means that the characters following after it 
     /*<==>*/
     System.out.print("string");System.out.println("also a string");
 
+> Tip: The last statement of your program does not need to have a semi-colon `;` as it will be added automatically, but for **only** the last statement.
 
 ###Command-line arguments
 
