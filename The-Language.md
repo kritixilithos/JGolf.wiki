@@ -1,0 +1,35 @@
+#The Language
+
+JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf.
+
+###STDOUT
+
+Here are the functions for outputting to the standard output stream (at least that's how I *think* it's called)
+
+`p(` is substituted with `System.out.print(` and `P(` is substituted with `System.out.println(`
+
+    p("Hello, ");P("World!");
+    /*<==>*/
+    System.out.print("Hello, ");System.out.println("World!");
+
+Note: the `[Pp]` followed by a `|` means that the characters following after it are a part of a String.
+
+    p|string|;P|also a string|
+    /*<==>*/
+    System.out.print("string");System.out.println("also a string");
+
+
+###Command-line arguments
+
+There are 6 pre-initialised variables that are used to hold data for the command line arguments. These may be used as normal variables in JGolf programs.
+
+| Variable | Type | Value | Default Value |
+| -------- | ---- | ----- | ------------- |
+| `a` | Array | the arguments | |
+| `A` | `int` | the length of the arguments | `1` |
+| `r` | `int` | Integer value of the first argument | `0` |
+| `R` | `double` | Double value of the first argument | `0.0` |
+| `g` | `char` | Char value of the first argument's first character | `' '` |
+| `G` | `char` Array | Char Array of the first argument | `null` |
+| `s` | `String` | String value of the first argument | `""` |
+| `S` | `String` | String value of the the arguments put together | `" "` |
