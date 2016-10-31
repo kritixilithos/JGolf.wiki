@@ -22,7 +22,7 @@ Note: the `[Pp]` followed by a `|` means that the characters following after it 
 
 ###Command-line arguments
 
-**NOTE: ** Look in the `README.md`'s [Command-Line Arguments Usage](https://github.com/kritixilithos/JGolf/blob/master/README.md#command-line-arguments-usage) section to learn how to use command-line args with your JGolf program.
+**NOTE:** Look in the `README.md`'s [Command-Line Arguments Usage](https://github.com/kritixilithos/JGolf/blob/master/README.md#command-line-arguments-usage) section to learn how to use command-line args with your JGolf program.
 
 There are 6 pre-initialised variables that are used to hold data for the command line arguments. These may be used as normal variables in JGolf programs.
 
