@@ -3,6 +3,8 @@
 JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf.
 
 ###STDOUT
+feature added 2016-10-29
+
 
 Here are the functions for outputting to the standard output stream (at least that's how I *think* it's called)
 
@@ -21,6 +23,7 @@ Note: the `[Pp]` followed by a `|` means that the characters following after it 
 > Tip: The last statement of your program does not need to have a semi-colon `;` as it will be added automatically, but for **only** the last statement.
 
 ###Command-line arguments
+(feature added 2016-10-30)
 
 **NOTE:** Read the `README.md`'s [Command-Line Arguments Usage](https://github.com/kritixilithos/JGolf/blob/master/README.md#command-line-arguments-usage) section to learn how to use command-line args with your JGolf program.
 
