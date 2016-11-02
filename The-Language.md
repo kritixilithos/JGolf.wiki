@@ -1,5 +1,3 @@
-#The Language
-
 JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf.
 
 ###STDOUT
