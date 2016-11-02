@@ -1,4 +1,4 @@
-JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf.
+JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf is shown here.
 
 ###STDOUT
 feature added 2016-10-29
