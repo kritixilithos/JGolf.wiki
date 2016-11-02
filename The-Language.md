@@ -47,3 +47,9 @@ For loops in JGolf are slightly shorter than in Java. They follow a different st
     f(variable, start, end, increment){
 
 **Note:** there is no whitespace between the final `)` and the `{` and these symbols are compulsory needed.
+
+The JGolf for-loop transpiles to this
+
+    for(int variable = start; variable <= end; variable+=increment){
+
+where `variable` is the incrementing variable, `start` is the value that you want to initialise `variable` with, `end` is the upper limit (inclusive) and `increment` is the incrementing variable (or decrementing).
