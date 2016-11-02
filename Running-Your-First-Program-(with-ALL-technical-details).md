@@ -1,5 +1,3 @@
-#Running your first program... and second and third, well you get the idea
-
 To be able to run JGolf programs, you need to be able to run Java and shell files.
 
 1. Download `compile.java` and `jgolf.sh`
