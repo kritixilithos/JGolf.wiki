@@ -37,3 +37,13 @@ There are 6 pre-initialised variables that are used to hold data for the command
 | `G` | `char` Array | Char Array of the first argument | `null` |
 | `s` | `String` | String value of the first argument | `""` |
 | `S` | `String` | String value of the the arguments put together by a space `" "` | `" "` |
+
+
+###For-loops
+(feature added 2016-11-02)
+
+For loops in JGolf are slightly shorter than in Java. They follow a different structure all together
+
+    f(variable, start, end, increment){
+
+**Note:** there is no whitespace between the final `)` and the `{` and these symbols are compulsory needed.
