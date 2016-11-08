@@ -1,8 +1,8 @@
 **TODO:** add explanations
 
-`"Hello, World!"`, 16 bytes
+`"Hello, World!"`, 18 bytes
 
-    P|Hello, World!|
+    P("Hello, World!")
 
 
 Cat program, 4 bytes
