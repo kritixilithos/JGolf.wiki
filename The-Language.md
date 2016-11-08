@@ -12,12 +12,6 @@ Here are the functions for outputting to the standard output stream (at least th
     /*<==>*/
     System.out.print("Hello, ");System.out.println("World!");
 
-Note: the `[Pp]` followed by a `|` means that the characters following after it are a part of a String.
-
-    p|string|;P|also a string|
-    /*<==>*/
-    System.out.print("string");System.out.println("also a string");
-
 > Tip: The last statement of your program does not need to have a semi-colon `;` as it will be added automatically, but for **only** the last statement.
 
 ###Command-line arguments
