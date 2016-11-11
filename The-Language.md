@@ -54,3 +54,31 @@ where `variable` is the incrementing variable, `start` is the value that you wan
 
 ###If-statements
 (feature added 2016-11-08)
+
+If-statements are basically the same in Java as in JGolf, except a bit shorter.
+
+ - `if(` becomes `F(`
+ - `else if(` becomes `eF`
+ - `}else{` becomes `}e{`
+
+Here's an `if-elseif-else` statement in Java:
+
+    //JAVA
+    if(1 < 0) {
+      //do stuff
+    }else if(1 < 1) {
+      //do other stuff
+    }else{
+      //do other other stuff
+    }
+
+and here's its equivalent in JGolf:
+
+    //JGolf
+    F(1 < 0) {
+      //do stuff
+    }eF(1 < 1) {
+      //do other stuff
+    }e{
+      //do other other stuff
+    }
