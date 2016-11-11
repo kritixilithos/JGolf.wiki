@@ -1,7 +1,7 @@
 JGolf is basically golfed-down Java. The part of the syntax that is golfed by JGolf is shown here.
 
 ###STDOUT
-feature added 2016-10-29
+*feature added 2016-10-29*
 
 
 Here are the functions for outputting to the standard output stream (at least that's how I *think* it's called)
@@ -15,7 +15,7 @@ Here are the functions for outputting to the standard output stream (at least th
 > Tip: The last statement of your program does not need to have a semi-colon `;` as it will be added automatically, but for **only** the last statement.
 
 ###Command-line arguments
-(feature added 2016-10-30)
+*feature added 2016-10-30*
 
 **NOTE:** Read the `README.md`'s [Command-Line Arguments Usage](https://github.com/kritixilithos/JGolf/blob/master/README.md#command-line-arguments-usage) section to learn how to use command-line args with your JGolf program.
 
@@ -34,7 +34,7 @@ There are 6 pre-initialised variables that are used to hold data for the command
 
 
 ###For-loops
-(feature added 2016-11-02)
+*feature added 2016-11-02*
 
 For loops in JGolf are slightly shorter than in Java. They follow a different structure all together
 
@@ -53,7 +53,7 @@ else
 where `variable` is the incrementing variable, `start` is the value that you want to initialise `variable` with, `end` is the upper/lower limit (inclusive) and `increment` is the incrementing (or decrementing) variable.
 
 ###If-statements
-(feature added 2016-11-08)
+*feature added 2016-11-08*
 
 If-statements are basically the same in Java as in JGolf, except a bit shorter.
 
