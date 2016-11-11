@@ -51,3 +51,6 @@ else
     for(int variable = start; variable <= end; variable+=increment){
 
 where `variable` is the incrementing variable, `start` is the value that you want to initialise `variable` with, `end` is the upper/lower limit (inclusive) and `increment` is the incrementing (or decrementing) variable.
+
+###If-statements
+(feature added 2016-11-08)
